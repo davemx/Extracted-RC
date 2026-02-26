@@ -11,13 +11,13 @@ android {
 
     namespace 'com.qualcomm.robotcore'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 28
-        versionCode 110
-        versionName "22.1"
+        versionCode 115
+        versionName "23.1"
 
         renderscriptTargetApi 28
         renderscriptSupportModeEnabled true

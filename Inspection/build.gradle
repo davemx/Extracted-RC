@@ -6,13 +6,13 @@ android {
 
     namespace 'org.firstinspires.inspection'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 28
-        versionCode 110
-        versionName "22.1"
+        versionCode 115
+        versionName "23.1"
     }
 
     buildTypes {

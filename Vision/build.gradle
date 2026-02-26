@@ -6,11 +6,11 @@ android {
 
     namespace 'org.firstinspires.ftc.vision'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     defaultConfig {
-        minSdkVersion 23
-        targetSdkVersion 23
+        minSdkVersion 24
+        targetSdkVersion 24
     }
 
     buildTypes {

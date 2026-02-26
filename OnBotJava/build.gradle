@@ -6,13 +6,13 @@ android {
 
     namespace 'com.google.blocks.ftcrobotcontroller.onbotjava'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 28
-        versionCode 70
-        versionName "14.1"
+        versionCode 75
+        versionName "15.1"
     }
 
     buildTypes {

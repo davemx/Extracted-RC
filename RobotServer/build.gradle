@@ -6,13 +6,13 @@ android {
 
     namespace 'org.firstinspires.ftc.robotcore.internal.webserver'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 28
-        versionCode 86
-        versionName "18.1"
+        versionCode 91
+        versionName "19.1"
 
     }
 

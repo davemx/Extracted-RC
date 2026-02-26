@@ -23,7 +23,7 @@ android {
 
     namespace 'org.firstinspires.ftc.teamcode'
 
-    compileSdkVersion 29
+    compileSdkVersion 30
 
     signingConfigs {
         debug {
@@ -40,7 +40,8 @@ android {
 
     defaultConfig {
         applicationId 'com.qualcomm.ftcrobotcontroller'
-        minSdkVersion 23
+        minSdkVersion 24
+        //noinspection ExpiredTargetSdkVersion
         targetSdkVersion 28
         multiDexEnabled false
 
